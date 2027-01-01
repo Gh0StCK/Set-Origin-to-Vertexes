@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "set_origin_to_vertexes"
+version = "1.0.5"
+name = "Fast Set Origin"
+tagline = "Place the origin at the center of selected mesh vertices"
+maintainer = "Gh0StCK"
+type = "add-on"
+website = "https://github.com/Gh0StCK/Set-Origin-to-Vertexes"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["/.git/", "/.github/", "/.gitignore", "__pycache__/", "*.pyc", "/*.zip"]
